@@ -1,0 +1,8 @@
+# Build outputs & release artifacts (uploaded to GitHub Releases instead of git history)
+BaminiLive.exe
+Tests/*.exe
+dist/
+*.pdb
+*.user
+*.suo
+.vs/
